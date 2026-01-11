@@ -1,0 +1,21 @@
+[{
+  "file": "C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8\\main.c",
+  "directory": "C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8",
+  "command": "C:/msys64/mingw64/bin/gcc.exe -c C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8\\main.c -o C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8\\main.c.o -target x86_64-w64-mingw32 -IC:\\msys64\\mingw64\\include\\c++\\14.2.0 -IC:\\msys64\\mingw64\\include\\c++\\14.2.0\\x86_64-w64-mingw32 -IC:\\msys64\\mingw64\\include\\c++\\14.2.0\\backward -IC:\\msys64\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\14.2.0\\include -IC:\\msys64\\mingw64\\include -IC:\\msys64\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\14.2.0\\include-fixed -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8\\ram.c",
+  "directory": "C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8",
+  "command": "C:/msys64/mingw64/bin/gcc.exe -c C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8\\ram.c -o C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8\\ram.c.o -target x86_64-w64-mingw32 -IC:\\msys64\\mingw64\\include\\c++\\14.2.0 -IC:\\msys64\\mingw64\\include\\c++\\14.2.0\\x86_64-w64-mingw32 -IC:\\msys64\\mingw64\\include\\c++\\14.2.0\\backward -IC:\\msys64\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\14.2.0\\include -IC:\\msys64\\mingw64\\include -IC:\\msys64\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\14.2.0\\include-fixed -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8\\processor.c",
+  "directory": "C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8",
+  "command": "C:/msys64/mingw64/bin/gcc.exe -c C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8\\processor.c -o C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8\\processor.c.o -target x86_64-w64-mingw32 -IC:\\msys64\\mingw64\\include\\c++\\14.2.0 -IC:\\msys64\\mingw64\\include\\c++\\14.2.0\\x86_64-w64-mingw32 -IC:\\msys64\\mingw64\\include\\c++\\14.2.0\\backward -IC:\\msys64\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\14.2.0\\include -IC:\\msys64\\mingw64\\include -IC:\\msys64\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\14.2.0\\include-fixed -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8\\include\\ram.h",
+  "directory": "C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8",
+  "command": "C:/msys64/mingw64/bin/g++.exe -c C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8\\include\\ram.h -o C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8\\include\\ram.h.o -target x86_64-w64-mingw32 -IC:\\msys64\\mingw64\\include\\c++\\14.2.0 -IC:\\msys64\\mingw64\\include\\c++\\14.2.0\\x86_64-w64-mingw32 -IC:\\msys64\\mingw64\\include\\c++\\14.2.0\\backward -IC:\\msys64\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\14.2.0\\include -IC:\\msys64\\mingw64\\include -IC:\\msys64\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\14.2.0\\include-fixed -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8\\include\\processor.h",
+  "directory": "C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8",
+  "command": "C:/msys64/mingw64/bin/g++.exe -c C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8\\include\\processor.h -o C:\\Users\\Utilisateur\\Documents\\chip8workspace\\chip8\\include\\processor.h.o -target x86_64-w64-mingw32 -IC:\\msys64\\mingw64\\include\\c++\\14.2.0 -IC:\\msys64\\mingw64\\include\\c++\\14.2.0\\x86_64-w64-mingw32 -IC:\\msys64\\mingw64\\include\\c++\\14.2.0\\backward -IC:\\msys64\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\14.2.0\\include -IC:\\msys64\\mingw64\\include -IC:\\msys64\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\14.2.0\\include-fixed -I.  -gdwarf-2  -O0  -Wall"
+ }]

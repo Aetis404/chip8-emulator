@@ -1,0 +1,6 @@
+build-Debug/
+*.o
+*.exe
+*.out
+.vscode/
+.DS_Store
